@@ -6,7 +6,7 @@ Save these five screenshots in this folder while on the `feature/screenshots` br
 | --- | --- |
 | `branches.png` | GitHub branches page showing `main`, `dev`, and retained feature branches |
 | `merged-pull-requests.png` | GitHub pull request list showing the merged feature PRs and release PR |
-| `commit-graph.png` | Terminal output from `git log --oneline --graph --all` |
+| `commit-graph.png` | GitHub commit history on `main`, showing feature commits and merge commits |
 | `ci-passing.png` | GitHub Actions page showing a successful CI run on `main` |
 | `v1-release.png` | GitHub release page showing the `v1.0.0` tag and release |
 

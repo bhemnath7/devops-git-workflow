@@ -104,4 +104,4 @@ gh release create v1.0.0 --title "v1.0.0" --notes "Initial release of the DevOps
 
 ## Screenshots
 
-Add screenshots of the branch list, merged pull requests, commit graph, passing CI run, and the tag/release to `screenshots/`. Use the filenames in [screenshots/README.md](screenshots/README.md) and do not include credentials or unrelated personal information.
+Add screenshots of the branch list, merged pull requests, commit history, passing CI run, and the tag/release to `screenshots/`. Use the filenames in [screenshots/README.md](screenshots/README.md) and do not include credentials or unrelated personal information.
