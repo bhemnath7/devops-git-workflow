@@ -28,6 +28,7 @@ The service provides a welcome response at `/` and a JSON health check at `/heal
 │   ├── git-workflow.md
 │   └── task-log.md
 ├── screenshots/
+│   ├── README.md
 │   └── .gitkeep
 ├── tests/
 │   └── test_app.py
@@ -103,4 +104,4 @@ gh release create v1.0.0 --title "v1.0.0" --notes "Initial release of the DevOps
 
 ## Screenshots
 
-Add screenshots of the branch list, merged pull requests, commit graph, passing CI run, and the tag/release to `screenshots/`. Use descriptive filenames and do not include credentials or personal information. The folder is tracked with `.gitkeep` until screenshots are added.
+Add screenshots of the branch list, merged pull requests, commit graph, passing CI run, and the tag/release to `screenshots/`. Use the filenames in [screenshots/README.md](screenshots/README.md) and do not include credentials or unrelated personal information.
